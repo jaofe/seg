@@ -1,0 +1,66 @@
+# Android Studio / Gradle
+.gradle/
+build/
+*/build/
+.cxx/
+.externalNativeBuild/
+.idea/
+local.properties
+*.iml
+*.hprof
+
+# Kotlin / Java
+*.class
+*.jar
+*.war
+*.ear
+*.apk
+*.ap_ 
+
+# Generated files
+captures/
+outputs/
+*.log
+
+# Gradle wrapper
+gradle-wrapper.jar
+gradle-wrapper.properties
+
+# Android Studio
+*.orig
+*.ipr
+*.iws
+.DS_Store
+
+# JetBrains
+*.idea/
+*.iws
+*.iml
+*.ipr
+
+# MacOS
+.DS_Store
+
+# Node / JS (if using any JS tools)
+node_modules/
+
+# Dataset folder
+/data/**
+
+# Python stuff (if any scripts)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# PyTorch / ML
+*.pth
+*.pt
+*.tflite
+*.ckpt
+*.h5
+*.onnx
+
+# Logs
+*.log
